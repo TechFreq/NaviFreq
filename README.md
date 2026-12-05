@@ -74,6 +74,30 @@ If you enjoy NaviFreq and would like to support future development, donations ar
 
 [Follow TechFreq on GitHub](https://github.com/TechFreq)
 
+
+## PS4 Hardware Screenshots
+
+Actual screenshots captured on a physical PS4 Pro
+running NaviFreq v0.5.9 Beta.
+
+| Now Playing | Album Tracks |
+|---|---|
+| ![Now Playing](screenshots/now-playing.webp) | ![Tracks](screenshots/tracks.webp) |
+
+| Music Search | On-Screen Keyboard |
+|---|---|
+| ![Search](screenshots/search.webp) | ![Keyboard](screenshots/keyboard.webp) |
+
+| Audio Visualizer | Hardware Diagnostics |
+|---|---|
+| ![Visualizer](screenshots/visualizer.webp) | ![Diagnostics](screenshots/diagnostics.webp) |
+
+| Server Settings | About NaviFreq |
+|---|---|
+| ![Settings](screenshots/settings.webp) | ![About](screenshots/about.webp) |
+
+
+
 ---
 
 NaviFreq is an independent homebrew project and is not affiliated with Sony or Navidrome.
