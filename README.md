@@ -1,0 +1,72 @@
+# NaviFreq
+
+### Your music. Your frequency.
+
+[![Version](https://img.shields.io/badge/Beta-v0.5.9-blue)](https://github.com/TechFreq/NaviFreq/releases)
+![Platform](https://img.shields.io/badge/Platform-PlayStation%204-blue)
+![Hardware](https://img.shields.io/badge/PS4%20Pro-Hardware%20Tested-green)
+[![Donate](https://img.shields.io/badge/Donate-PayPal-yellow)](https://paypal.me/techfreq)
+
+NaviFreq is a native PS4 homebrew music streaming application designed to bring your self-hosted Navidrome music library directly to your PlayStation 4.
+
+Developed by **TechFreq** and tested on physical PS4 Pro hardware.
+
+## Features
+
+- Native 1080p interface
+- Navidrome music streaming
+- Album browsing and music search
+- Responsive controller navigation
+- Custom on-screen keyboard
+- Persistent server profiles
+- Playback queue
+- Play, pause, seek, shuffle and repeat
+- Volume controls
+- HDMI and headphone audio playback
+- Music playback while browsing within the application
+- Real-time 24-band audio visualizer
+- Live connection status and latency monitoring
+- Built-in hardware diagnostics
+
+## Installation
+
+1. Download the latest PKG from the Releases section.
+2. Install it using your compatible PS4 homebrew environment.
+3. Launch NaviFreq.
+4. Open Settings and enter your Navidrome server address, username and password.
+5. Test your connection and save your profile.
+6. Enjoy your music!
+
+## Development roadmap
+
+- [x] Native PS4 interface
+- [x] Navidrome connectivity
+- [x] Music streaming and playback
+- [x] Controller navigation
+- [x] Audio visualization
+- [x] Connection monitoring
+- [ ] Album artwork
+- [ ] Expanded artist and song browsing
+- [ ] Enhanced streaming quality controls
+- [ ] Favorites and playlists
+- [ ] Advanced queue management
+- [ ] Improved visualizer modes
+- [ ] Last.fm scrobbling
+- [ ] Voice search research
+- [ ] System-level background playback research
+
+## Beta notice
+
+NaviFreq is actively under development. The v0.5.9 beta has been tested on physical PS4 Pro hardware. Bugs and compatibility limitations may exist.
+
+## Support development
+
+If you enjoy NaviFreq and would like to support future development, donations are greatly appreciated but never required.
+
+[Support TechFreq via PayPal](https://paypal.me/techfreq)
+
+[Follow TechFreq on GitHub](https://github.com/TechFreq)
+
+---
+
+NaviFreq is an independent homebrew project and is not affiliated with Sony or Navidrome.
