@@ -44,6 +44,11 @@ Developed by **TechFreq** and tested on physical PS4 Pro hardware.
 5. Test your connection and save your profile.
 6. Enjoy your music!
 
+[![Download NaviFreq](https://img.shields.io/badge/Download-NaviFreq%20Beta-00BFFF?style=for-the-badge&logo=playstation)](https://github.com/TechFreq/NaviFreq/releases)
+
+[![Support TechFreq](https://img.shields.io/badge/Support-PayPal-00457C?style=for-the-badge&logo=paypal)](https://paypal.me/techfreq)
+
+
 ## Development roadmap
 
 - [x] Native PS4 interface
