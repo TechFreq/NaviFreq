@@ -1,3 +1,10 @@
+<p align="center">
+  <img src="navifreq-logo.png" width="280" alt="NaviFreq Logo">
+</p>
+
+<h1 align="center">NaviFreq</h1>
+<p align="center"><b>Your music. Your frequency.</b></p>
+
 # NaviFreq
 
 ### Your music. Your frequency.
