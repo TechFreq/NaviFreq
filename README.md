@@ -9,10 +9,11 @@
 
 ### Your music. Your frequency.
 
-[![Version](https://img.shields.io/badge/Beta-v0.5.9-blue)](https://github.com/TechFreq/NaviFreq/releases)
+[![Version](https://img.shields.io/badge/Beta-v0.7.1-blue)](https://github.com/TechFreq/NaviFreq/releases)
 ![Platform](https://img.shields.io/badge/Platform-PlayStation%204-blue)
 ![Hardware](https://img.shields.io/badge/PS4%20Pro-Hardware%20Tested-green)
 [![Donate](https://img.shields.io/badge/Donate-PayPal-yellow)](https://paypal.me/techfreq)
+[![Ko-fi](https://img.shields.io/badge/Donate-Ko--fi-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/techfreq)
 
 NaviFreq is a native PS4 homebrew music streaming application designed to bring your self-hosted Navidrome music library directly to your PlayStation 4.
 
@@ -48,6 +49,7 @@ Developed by **TechFreq** and tested on physical PS4 Pro hardware.
 
 [![Support TechFreq](https://img.shields.io/badge/Support-PayPal-00457C?style=for-the-badge&logo=paypal)](https://paypal.me/techfreq)
 
+[![Support Ko-fi](https://img.shields.io/badge/Donate-Ko--fi-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/techfreq)
 
 ## Development roadmap
 
@@ -57,12 +59,14 @@ Developed by **TechFreq** and tested on physical PS4 Pro hardware.
 - [x] Controller navigation
 - [x] Audio visualization
 - [x] Connection monitoring
-- [ ] Album artwork
-- [ ] Expanded artist and song browsing
+- [x] Album artwork
+- [x] Expanded artist and song browsing
 - [ ] Enhanced streaming quality controls
-- [ ] Favorites and playlists
-- [ ] Advanced queue management
+- [x] Favorites and playlists
+- [x] Advanced queue management
 - [ ] Improved visualizer modes
+
+FUTURE PLANNED
 - [ ] Last.fm scrobbling
 - [ ] Voice search research
 - [ ] System-level background playback research
@@ -74,6 +78,8 @@ NaviFreq is actively under development. The v0.5.9 beta has been tested on physi
 ## Support development
 
 If you enjoy NaviFreq and would like to support future development, donations are greatly appreciated but never required.
+
+[![Ko-fi](https://img.shields.io/badge/Donate-Ko--fi-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/techfreq)
 
 [Support TechFreq via PayPal](https://paypal.me/techfreq)
 
